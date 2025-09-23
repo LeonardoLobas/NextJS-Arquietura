@@ -8,13 +8,14 @@
         "dev:web-public": "npm run dev --workspace=@alura/web-public",
         "build:web-public": "npm run build --workspace=@alura/web-public",
         "start:web-public": "npm run start --workspace=@alura/web-public",
-        "design-system": "--workspace=@alura/design-system"
+        "design-system": "--workspace=@alura/design-system",
+        "utils": "npm run <script-name> --workspace=@alura/utils",
+        "test:utils": "npm run test --workspace=@alura/utils"
     },
     "devDependencies": {
         "@types/react": "^19.1.13"
     },
     "dependencies": {
-        "@types/jest": "30.0.0",
-        "@next/eslint-plugin-next": "^15.5.3"
+        "@types/jest": "30.0.0"
     }
 }
